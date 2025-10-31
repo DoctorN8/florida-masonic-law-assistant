@@ -1,0 +1,32 @@
+# Core dependencies
+numpy
+pandas
+faiss-cpu
+sentence-transformers
+
+# LLM Integration
+groq
+ollama
+
+# Web framework and UI
+gradio
+streamlit
+
+# Text processing
+nltk
+regex
+
+# Utilities
+python-dotenv
+tqdm
+typing-extensions
+
+# Logging and monitoring
+loguru
+
+# Development and testing
+pytest
+black
+flake8
+isort
+mypy
